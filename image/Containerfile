@@ -1,0 +1,7 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Everything needed to build the image. Nothing is installed on the host.
+FROM registry.fedoraproject.org/fedora:45
+RUN dnf -y --setopt=install_weak_deps=False install \
+      gcc cmake make glibc-static busybox kernel-core kernel-modules-core kernel-modules microcode_ctl \
+      grub2-efi-x64 shim-x64 mtools util-linux cpio zstd kmod xz findutils gawk \
+    && dnf clean all

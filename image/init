@@ -1,0 +1,4 @@
+#!/bin/pin0 /bin/sh
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Boot script of the USB image. The kernel starts it as PID 1; the work is in dhejavu.sh.
+exec /bin/sh /bin/dhejavu.sh --usb
